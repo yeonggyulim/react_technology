@@ -10,7 +10,7 @@
     "esm": "^3.2.22",
     "joi": "^14.3.1",
     "jsonwebtoken": "^8.5.1",
-    "koa": "^2.7.0",
+    "koa": "^3.3.1",
     "koa-bodyparser": "^4.2.1",
     "koa-router": "^7.4.0",
     "koa-static": "5.0.0",
